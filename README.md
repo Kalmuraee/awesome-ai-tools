@@ -303,6 +303,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [DataPup](https://github.com/DataPupOrg/DataPup) - Database client with AI-powered query assistance to generate context based queries.
 - [Gito](https://github.com/Nayjest/Gito) - AI code reviewer for GitHub Actions or local use, compatible with any LLM and integrated with Jira/Linear.
 
+- [OpenMagic](https://github.com/Kalmuraee/OpenMagic) - Open-source AI coding toolbar for web apps: select a UI element in the browser, review the proposed source diff, and apply verified edits locally. #opensource
+
 
 ## Image
 
